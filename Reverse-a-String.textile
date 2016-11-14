@@ -1,7 +1,0 @@
-
-function reverseString(str) {
- var astr=str.split('').reverse().join('');
-  return astr;
-}
-
-reverseString("hello");
